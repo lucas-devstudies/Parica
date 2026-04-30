@@ -2,24 +2,32 @@
     <app-navbar class="w-100"></app-navbar>
     <div class="container m-0 p-0" style="height: auto;">
         <app-carousel></app-carousel>
-        <section class="news">
+        <section class="news" id="news">
             <h2>Novidades</h2>
             <p>Lista de elementos</p>
         </section>
-        <section class="graphics">
+        <section class="graphics" id="graphics">
             <h2>Grafismos</h2>
             <p>Lista de elementos</p>
         </section>
-        <section class="crafts">
+        <section class="crafts" id="crafts">
             <h2>Artesanatos</h2>
             <p>Lista de elementos</p>
         </section>
-        <section class="learn">
+        <section class="learn" id="learn">
             <h2>Aprenda</h2>
             <p>Lista de elementos</p>
         </section>
-        <section class="artists">
-            <p>Lista de artistas</p>
+        <section class="artists" id="artists">
+            <h2>Artistas</h2>
+            <div class="d-flex">
+                <app-person-image
+                    name="Kammy Wará"
+                    gender="F"
+                    bgImage="assets/bg-person1.png" 
+                    person="assets/person1.png"
+                ></app-person-image>            
+            </div>
         </section>
     </div>
 </div>

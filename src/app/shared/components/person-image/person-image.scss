@@ -1,0 +1,19 @@
+:host{
+    display: flex;
+    flex-direction: column;
+    width: 18rem;
+    height: 30rem;
+    overflow: hidden;
+    border-radius: 1rem;
+}
+img{
+    width: fit-content;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+:host:hover{
+    img{
+        transform: scale(1.1);
+    }
+}
