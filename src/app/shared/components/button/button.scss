@@ -1,0 +1,36 @@
+button{
+    width: 100%;
+    border-radius: 2rem;
+}
+.primary{
+    background-color: var(--color-primary);
+    color: var(--color-black);
+}
+.primary:active{
+    background-color: var(--color-second);
+    color: var(--color-quaternary);
+}
+.primary-outline{
+    color: var(--color-primary);
+    border: 0.01rem solid var(--color-primary);
+}
+.primary-outline:hover,.primary-outline:active{
+    background-color: var(--color-primary);
+    color: var(--color-quaternary);
+}
+.second-outline{
+    color: var(--color-second);
+    border: 0.01rem solid var(--color-second);
+}
+.second-outline:hover,.second-outline:active{
+    background-color: var(--color-second);
+    color: var(--color-quaternary);
+}
+.third-outline{
+    color: var(--color-third);
+    border: 0.01rem solid var(--color-third);
+}
+.third-outline:hover,.third-outline:active{
+    background-color: var(--color-third);
+    color: var(--color-quaternary);
+}
