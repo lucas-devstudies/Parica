@@ -1,32 +1,77 @@
 <div class="container-fluid m-0 p-0 d-flex align-items-center flex-column">
     <app-navbar class="w-100"></app-navbar>
-    <div class="container m-0 p-0" style="height: auto;">
+    <div class="container-lg p-0 m-0">
         <app-carousel></app-carousel>
+    </div>
+    <div class="container-lg m-0 p-0 mb-2 mx-5" style="height: auto;">
         <section class="news" id="news">
-            <h2>Novidades</h2>
-            <p>Lista de elementos</p>
+            <h2 class="news-text fw-bold">Novidades</h2>
+            <div #scrollContainer class="news-list">
+
+            </div>
         </section>
         <section class="graphics" id="graphics">
             <h2>Grafismos</h2>
-            <p>Lista de elementos</p>
+            <div #scrollContainer class="graphics-list">
+
+            </div>
         </section>
         <section class="crafts" id="crafts">
             <h2>Artesanatos</h2>
-            <p>Lista de elementos</p>
+            <div #scrollContainer class="crafts-list">
+
+            </div>
         </section>
         <section class="learn" id="learn">
-            <h2>Aprenda</h2>
-            <p>Lista de elementos</p>
+            <h2>Aprenda mais</h2>
+            <div class="learn-container d-flex gap-2">
+                <app-button
+                    text="Grafismo"
+                    variant="primary-outline"
+                ></app-button>
+                <app-button
+                    text="Artesanato"
+                    variant="primary-outline"
+                ></app-button>
+                <app-button
+                    text="Pintura"
+                    variant="primary-outline"
+                ></app-button>
+            </div>
         </section>
         <section class="artists" id="artists">
             <h2>Artistas</h2>
-            <div class="d-flex">
+            <div id="list" #scrollContainer class="artists-list d-flex">
                 <app-person-image
                     name="Kammy Wará"
                     gender="F"
                     bgImage="assets/bg-person1.png" 
                     person="assets/person1.png"
-                ></app-person-image>            
+                ></app-person-image>    
+                <app-person-image
+                    name="Kammy Wará"
+                    gender="F"
+                    bgImage="assets/bg-person1.png" 
+                    person="assets/person1.png"
+                ></app-person-image>   
+                <app-person-image
+                    name="Kammy Wará"
+                    gender="F"
+                    bgImage="assets/bg-person1.png" 
+                    person="assets/person1.png"
+                ></app-person-image>   
+                <app-person-image
+                    name="Kammy Wará"
+                    gender="F"
+                    bgImage="assets/bg-person1.png" 
+                    person="assets/person1.png"
+                ></app-person-image>   
+                <app-person-image
+                    name="Kammy Wará"
+                    gender="F"
+                    bgImage="assets/bg-person1.png" 
+                    person="assets/person1.png"
+                ></app-person-image>   
             </div>
         </section>
     </div>

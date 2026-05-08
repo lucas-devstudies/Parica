@@ -11,12 +11,18 @@ button{
     color: var(--color-quaternary);
 }
 .primary-outline{
-    color: var(--color-primary);
     border: 0.01rem solid var(--color-primary);
+    color: var(--color-primary);
 }
 .primary-outline:hover,.primary-outline:active{
     background-color: var(--color-primary);
-    color: var(--color-quaternary);
+    color: var(--color-white);
+}
+
+
+.second{
+    background-color: var(--color-second);
+    color: var(--color-primary);
 }
 .second-outline{
     color: var(--color-second);
